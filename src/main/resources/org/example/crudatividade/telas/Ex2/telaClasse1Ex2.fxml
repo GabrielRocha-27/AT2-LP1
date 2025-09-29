@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.crudatividade.Ex2.telaClasse1Ex2Controller">
+   <children>
+      <Label layoutX="175.0" layoutY="43.0" text="Classe Cidade: Música!">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <Separator layoutX="66.0" layoutY="78.0" prefHeight="15.0" prefWidth="445.0" />
+      <Label layoutX="66.0" layoutY="135.0" text="Extensão:">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="66.0" layoutY="190.0" text="População:">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="66.0" layoutY="243.0" text="Está um Caos:">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <RadioButton fx:id="rb_sim" layoutX="175.0" layoutY="245.0" mnemonicParsing="false" selected="true" text="Sim">
+         <toggleGroup>
+            <ToggleGroup fx:id="caos" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="rb_nao" layoutX="278.0" layoutY="245.0" mnemonicParsing="false" text="Não" toggleGroup="$caos" />
+      <Button fx:id="btn_instanciar" layoutX="261.0" layoutY="321.0" mnemonicParsing="false" onAction="#instanciar" text="Instanciar">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Button>
+      <TextField fx:id="txf1" layoutX="151.0" layoutY="133.0" />
+      <TextField fx:id="txf2" layoutX="151.0" layoutY="188.0" />
+      <Label layoutX="322.0" layoutY="137.0" text="Apenas números" />
+      <Label layoutX="317.0" layoutY="192.0" text="Apenas números Inteiros" />
+   </children>
+</Pane>
